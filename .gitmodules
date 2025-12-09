@@ -1,0 +1,6 @@
+[submodule "Frontend"]
+	path = Frontend
+	url = https://github.com/ShiY4/coinbase-frontend.git
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/ShiY4/coinbase-backend.git
